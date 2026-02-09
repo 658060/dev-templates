@@ -13,7 +13,7 @@ to use a template with name `$TEMPLATE`, first
 then run the following commands:
 
 ```sh
-nix flake init --template CharredLee/dev-templates#$TEMPLATE
+nix flake init --template 658060/dev-templates#$TEMPLATE
 direnv allow
 ```
 
@@ -29,6 +29,7 @@ valid template names are listed in the following table.
 | c             | the C programming language    | `c`             |
 | haskell       | haskell                       | `haskell`       |
 | lean4         | the lean theorem prover       | `lean`          |
+| ocaml         | ocaml, with dune              | `ocaml`         |
 | javascript    | javascript via nodejs         | `node`          |
 | python        | python with uv                | `python`        |
 | rocq          | theorem prover, formerly coq  | `rocq`          |
@@ -48,7 +49,7 @@ here are the currently planned features and improvements to this project:
   - [x] ~~haskell~~
     - [ ] agda
   - [x] ~~node.js~~
-  - [ ] ocaml
+  - [x] ocaml
   - [x] ~~rocq~~
   - [ ] zig
 - [ ] **update the python template:** currently, the python template uses the

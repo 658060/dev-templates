@@ -23,6 +23,10 @@
         path = ./templates/node;
         description = "nodejs development environment template";
       };
+      ocaml = {
+        path = ./templates/ocaml;
+        description = "ocaml development environment template";
+      };
       python = {
         path = ./templates/python;
         description = "python development environment template, with uv";
